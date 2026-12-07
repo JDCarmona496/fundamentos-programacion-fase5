@@ -1,0 +1,22 @@
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales y configuraciones locales
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos locales de trabajo (no publicar)
+AGENTS.md
+Resultados_Pruebas_Problema_01.txt
+*.docx
+*.pdf
+*.zip
